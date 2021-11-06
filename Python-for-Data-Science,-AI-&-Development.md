@@ -31,3 +31,8 @@ Learning Objectives
 * Apply your knowledge of dictionaries using JupyterLab.
 * Create sets to demonstrate understanding of the differences between sets, tuples, and lists.
 * Apply your knowledge of sets using JupyterLab.
+***
+* [Hands-On Lab: Lists](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-1-1-Write_your_first_python_code.ipynb)
+*  [Hands-On Lab: Tuples](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-2-1-Tuples.ipynb)
+* [Hands-On Lab: Dictionaries](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-2-3-Dictionaries.ipynb)
+* [Hands-On Lab: Sets](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-2-4-Sets.ipynb)
