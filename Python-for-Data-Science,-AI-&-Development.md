@@ -54,3 +54,9 @@ Learning Objectives
 * Apply your knowledge of functions using JupyterLab.
 * Demonstrate the use of exception handling using JupyterLab.
 * Explain objects and classes by identifying data types and creating a class.
+***
+* [Hands-On Lab: Conditions and Branching](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-3-1-Conditions.ipynb)
+* [Hands-On Lab: Loops](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-3-2-Loops.ipynb)
+* [Hands-On Lab: Functions](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-3-3-Functions.ipynb)
+* [Hands-On Lab: Exception Handling](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-3-4-ExcecptionHandling.ipynb)
+* [Hands-On Lab: Objects and Classes](https://github.com/dynamiteTNT/IBM-Data-Science-Professional-Certificate/blob/main/4_Python%20for%20Data%20Science%2C%20AI%20%26%20Development/PY0101EN-3-5-Classes.ipynb)
